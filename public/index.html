@@ -893,34 +893,47 @@
             display: flex !important;
             flex-direction: row !important;
             align-items: stretch !important;
-            margin-left: -5px !important;
-            margin-right: -5px !important;
+            margin-left: 0 !important;
+            margin-right: 0 !important;
         }
 
         .formkit-form[data-uid="b5944f0009"] .formkit-field {
-            flex: 100 1 auto !important;
-            margin: 0 5px 0 5px !important;
+            flex: 1 1 75% !important;
             min-width: 0 !important;
+            margin: 0 5px 0 0 !important;
         }
 
         .formkit-form[data-uid="b5944f0009"] .formkit-submit {
-            flex: 1 1 auto !important;
-            margin: 0 5px 0 5px !important;
+            flex: 0 0 auto !important;
+            margin: 0 !important;
             padding: 0 !important;
             white-space: nowrap !important;
         }
 
-        .formkit-form[data-uid="b5944f0009"] .formkit-fields[data-stacked="false"] .formkit-field,
-        .formkit-form[data-uid="b5944f0009"] .formkit-fields[data-stacked="false"] .formkit-submit {
-            margin: 0 5px 0 5px !important;
-        }
-
         .formkit-form[data-uid="b5944f0009"] .formkit-fields[data-stacked="false"] .formkit-field {
-            flex: 100 1 auto !important;
+            flex: 1 1 75% !important;
+            margin: 0 5px 0 0 !important;
         }
 
         .formkit-form[data-uid="b5944f0009"] .formkit-fields[data-stacked="false"] .formkit-submit {
-            flex: 1 1 auto !important;
+            flex: 0 0 auto !important;
+            margin: 0 !important;
+        }
+
+        .formkit-form[data-uid="b5944f0009"] .formkit-input {
+            width: 100% !important;
+        }
+
+        .formkit-form[data-uid="b5944f0009"][min-width~="700"] .formkit-fields[data-stacked="false"] .formkit-field,
+        .formkit-form[data-uid="b5944f0009"][min-width~="800"] .formkit-fields[data-stacked="false"] .formkit-field {
+            flex: 1 1 75% !important;
+            margin: 0 5px 0 0 !important;
+        }
+
+        .formkit-form[data-uid="b5944f0009"][min-width~="700"] .formkit-fields[data-stacked="false"] .formkit-submit,
+        .formkit-form[data-uid="b5944f0009"][min-width~="800"] .formkit-fields[data-stacked="false"] .formkit-submit {
+            flex: 0 0 auto !important;
+            margin: 0 !important;
         }
 
         @media (max-width: 520px) {
